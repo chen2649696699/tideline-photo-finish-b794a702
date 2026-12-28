@@ -1,0 +1,4 @@
+Python 3.12.16 | Darwin arm64 | Godot 4.5.1.stable.official.f62fdbde1
+[PASS] PACKAGE requirements, starter, environment, reference and test inputs present
+[PASS] PACKAGE starter: 18 resource paths, import and main-scene launch
+[PASS] PACKAGE final: 46 resource paths, import and main-scene launch

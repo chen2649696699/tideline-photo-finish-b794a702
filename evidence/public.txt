@@ -1,0 +1,9 @@
+Python 3.12.16 | Darwin arm64 | Godot 4.5.1.stable.official.f62fdbde1
+[PASS] CANDIDATE 46 resource paths and launch
+  Godot | BENCH permutations=6 paths=301 grid=6561 rates=3
+[PASS] T1 six scene-tree orders, A@1/6 B@1/2 C@5/6
+[PASS] T2 301 paths including reverse, miss, repair, shared endpoints, ties, rotated gates
+[PASS] T3 6561 exact events lists, buckets=[4743, 1140, 514, 164], multi=678, end hits=540
+[PASS] T4 570/11 vs 259/5 ticks, winner=41, difference=1/55 tick = 1/3300 s
+[PASS] T5 66 tapes, 7920 steps, stable rankings at 30/60/144 Hz, 70 comparisons
+Public timing interface only. Review ghost isolation and gameplay using AGENT_PLAY.md.

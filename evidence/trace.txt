@@ -1,0 +1,1 @@
+[PASS] TRACE R1..R6 <-> T1..T6, 100 points, links and observations present

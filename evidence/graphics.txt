@@ -1,0 +1,26 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5
+
+RENDER (1440, 810) zh frames=17 failures=0
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5
+
+RENDER (1280, 720) en frames=17 failures=0
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5
+
+RENDER (1280, 720) zh frames=2 failures=0
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5
+
+RENDER (960, 540) zh frames=17 failures=0
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5
+
+WINDOW (1040.0, 800.0) CONTENT (0.0, 107.5) x0.72222222222222 [X: (0.722222, 0.0), Y: (0.0, 0.722222), O: (0.0, 108.0)]
+INPUT completed failures=0
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5
+
+WINDOW (1472.0, 630.0) CONTENT (176.0, 0.0) x0.77777777777778 [X: (0.777778, 0.0), Y: (0.0, 0.777778), O: (176.0, 0.0)]
+INPUT completed failures=0

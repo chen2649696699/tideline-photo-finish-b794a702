@@ -1,0 +1,29 @@
+Python 3.12.16 | Darwin arm64 | Godot 4.5.1.stable.official.f62fdbde1
+[PASS] PACKAGE requirements, starter, environment, reference and test inputs present
+[PASS] PACKAGE starter: 18 resource paths, import and main-scene launch
+[PASS] PACKAGE final: 46 resource paths, import and main-scene launch
+[PASS] TRACE R1..R6 <-> T1..T6, 100 points, links and observations present
+  Godot | BENCH permutations=6 paths=301 grid=6561 rates=3
+[PASS] T1 six scene-tree orders, A@1/6 B@1/2 C@5/6
+[PASS] T2 301 paths including reverse, miss, repair, shared endpoints, ties, rotated gates
+[PASS] T3 6561 exact events lists, buckets=[4743, 1140, 514, 164], multi=678, end hits=540
+[PASS] T4 570/11 vs 259/5 ticks, winner=41, difference=1/55 tick = 1/3300 s
+[PASS] T5 66 tapes, 7920 steps, stable rankings at 30/60/144 Hz, 70 comparisons
+  Godot | LIVE physics=120 presentation=61 drivers=22
+[PASS] T5/callbacks 30 Hz, 61 presentation calls, 120 physics calls, 22 exact tapes
+  Godot | LIVE physics=120 presentation=120 drivers=22
+[PASS] T5/callbacks 60 Hz, 120 presentation calls, 120 physics calls, 22 exact tapes
+  Godot | LIVE physics=120 presentation=287 drivers=22
+[PASS] T5/callbacks 144 Hz, 287 presentation calls, 120 physics calls, 22 exact tapes
+  Godot | SESSION actions=42 ghost=4 storage=26 tapes=4
+[PASS] T5/ghost isolated 4/4
+[PASS] T6 actions 42/42, storage 26/26, dock=377621/811, base=437643/401, chase=842259/811, brake=871961/808 ticks
+  Godot | KEYS physics=1039 presentation=520 page=result
+[PASS] T6/input 30 Hz chase: 1039 steps, 520 presentation calls, exact tape and PB
+  Godot | KEYS physics=1092 presentation=1092 page=result
+[PASS] T6/input 60 Hz base: 1092 steps, 1092 presentation calls, exact tape and PB
+  Godot | KEYS physics=1039 presentation=2494 page=result
+[PASS] T6/input 144 Hz chase: 1039 steps, 2494 presentation calls, exact tape and PB
+  Godot | KEYS physics=1080 presentation=1080 page=result
+[PASS] T6/input 60 Hz brake: 1080 steps, 1080 presentation calls, exact tape and PB
+[PASS] Automated reference checks complete. Review the human/Agent rubric separately.

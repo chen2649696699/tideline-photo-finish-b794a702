@@ -1,0 +1,13 @@
+[PASS] negative drop T3 | exit=1 | [FAIL] R3/T3 missing, duplicated or cross-linked
+[PASS] negative whole tick only | exit=1 | [FAIL] T4 n40[0] got 52, need 51
+[PASS] negative missing entry | exit=1 | [FAIL] unregistered file judge/fixtures/straight.csv
+[PASS] negative digest mismatch | exit=1 | [FAIL] SHA-256 or length mismatch starter/core/course.gd
+[PASS] negative missing license | exit=1 | required license missing LICENSES/Godot-LICENSE.txt
+[PASS] negative broken scene | exit=1 | [FAIL] missing, empty or linked file: <copy>/starter/no_program.gd
+[PASS] negative unsolved workshop | exit=1 | [FAIL] T1 order [2, 1, 0] length 0, need 3
+[PASS] negative non-default physics | exit=1 | [FAIL] expected 60 Hz physics, got 120
+[PASS] negative 32-bit determinant | exit=1 | [FAIL] T2 path 297[0][0] length 1, need 0
+[PASS] negative failed ghost evidence | exit=1 | [FAIL] failed evidence: [FAIL] T5/ghost isolated 4/4
+[PASS] negative missing input evidence | exit=1 | [FAIL] T6 missing or duplicate T6/input 144 Hz chase
+[PASS] valid editor variant | uid, default 60 Hz, comment, directory and path template
+[PASS] 11/11 negative controls; source tree untouched
