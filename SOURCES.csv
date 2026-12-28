@@ -1,0 +1,89 @@
+path,role,author_or_upstream,origin,version,license,license_file,sha256
+.gitattributes,字节保留规则,本题交付方（AI 辅助制作）,本题原创 / 字节保留规则,1.0,Commissioned-original,LICENSES/ORIGINAL.md,3950b5315b06c8fe8b1cbf82ed6b1b1442467243033e1290907ac89c5a2e6d7d
+AGENT_PLAY.md,试玩和计分协议,本题交付方（AI 辅助制作）,本题原创 / 试玩和计分协议,1.0,Commissioned-original,LICENSES/ORIGINAL.md,84d522bcb2492be7fcb0db2e17fb4b7efa18d612580453036d355b11c73a9a02
+ENVIRONMENT.md,运行环境,本题交付方（AI 辅助制作）,本题原创 / 运行环境,1.0,Commissioned-original,LICENSES/ORIGINAL.md,f28295acc8267b22d1c390fa75536b4369fe17349f210982643f9e5aaf1eedb7
+LICENSES/CPython-LICENSE.txt,CPython 许可声明,Python Software Foundation et al.,https://docs.python.org/3.12/license.html (CPython 3.12.16 stdlib LICENSE.txt),3.12.16,PSF-and-notices,LICENSES/CPython-LICENSE.txt,3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf
+LICENSES/Godot-COPYRIGHT.txt,Godot 第三方声明,Godot Engine contributors and listed upstream owners,https://github.com/godotengine/godot/blob/4.5.1-stable/COPYRIGHT.txt,4.5.1-stable,Godot-third-party,LICENSES/Godot-COPYRIGHT.txt,2039020f520ebd55592070ede2ef38dfbc28a6550140008da004143872789e5d
+LICENSES/Godot-LICENSE.txt,Godot 引擎许可,Godot Engine contributors,https://github.com/godotengine/godot/blob/4.5.1-stable/LICENSE.txt,4.5.1-stable,MIT,LICENSES/Godot-LICENSE.txt,b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80
+LICENSES/ORIGINAL.md,原创授权与依赖说明,本题交付方（AI 辅助制作）,本题原创 / 原创授权与依赖说明,1.0,Commissioned-original,LICENSES/ORIGINAL.md,274e2802e89d333a881aa87f99e5a09d9562a9d8fa67d0fb551c73f25c812274
+README.md,入口与复验指引,本题交付方（AI 辅助制作）,本题原创 / 入口与复验指引,1.0,Commissioned-original,LICENSES/ORIGINAL.md,2f544f9d2fbda9dd4e6ff70ffc20b12df67fa79c01f0be502f72830870f6c955
+REQUIREMENTS.md,竞速原始题面,本题交付方（AI 辅助制作）,本题原创 / 竞速原始题面,1.0,Commissioned-original,LICENSES/ORIGINAL.md,80fab76cde7661d70cf73d7d247a4e766879b8c0bbc28ee85ffc411bfe651fc8
+TRACE.csv,需求测试证据关系,本题交付方（AI 辅助制作）,本题原创 / 需求测试证据关系,1.0,Commissioned-original,LICENSES/ORIGINAL.md,2242c476af667322547c9964309b96910ef3a14c1dd1f103a83840a8887ee783
+design/DECISIONS.md,设计迭代与技术说明,本题交付方（AI 辅助制作）,本题原创 / 设计迭代与技术说明,1.0,Commissioned-original,LICENSES/ORIGINAL.md,8513d5cda1d456d00cf4780f3283af16da320586db2a1be31b692a3b5af9b979
+design/DEVELOPMENT.md,AI 开发轨迹,本题交付方（AI 辅助制作）,本题原创 / AI 开发轨迹,1.0,Commissioned-original,LICENSES/ORIGINAL.md,15d4995c26595d8eb8d5edcd6e38511b489f189e5f35a208425e38a7c37428fd
+design/PLAYTEST.md,实机与脚本试玩反馈,本题交付方（AI 辅助制作）,本题原创 / 实机与脚本试玩反馈,1.0,Commissioned-original,LICENSES/ORIGINAL.md,1bc8f4843992f3bd52458b4ff3c3a49e63fe604ac5cbe5eeaee9607fc073c704
+design/bake.py,原创赛道烘焙,本题交付方（AI 辅助制作）,本题原创 / 原创赛道烘焙,1.0,Commissioned-original,LICENSES/ORIGINAL.md,291708b138b735ea3d64a3fb8f81b3c1864f9569fc2f97c1f512c7f61a45df0f
+design/mouse.gd,鼠标操作回归,本题交付方（AI 辅助制作）,本题原创 / 鼠标操作回归,1.0,Commissioned-original,LICENSES/ORIGINAL.md,4de104b1e3b8c0dcc5e72751b118e2bdf05047887d61373018dc42bff7c59db5
+design/rebuild.py,分离题包工具,本题交付方（AI 辅助制作）,本题原创 / 分离题包工具,1.0,Commissioned-original,LICENSES/ORIGINAL.md,4bc66f0dcbd9e3cf04d877c41ee3658c5159c1497ee6585c482e0c46e1f51ac5
+design/record_drives.gd,按键夹具采集,本题交付方（AI 辅助制作）,本题原创 / 按键夹具采集,1.0,Commissioned-original,LICENSES/ORIGINAL.md,88464768f984494baee5d0b9e970f7f174b87cf511537a63ea64471e3bc9a6d8
+design/render.gd,实机截图脚本,本题交付方（AI 辅助制作）,本题原创 / 实机截图脚本,1.0,Commissioned-original,LICENSES/ORIGINAL.md,6974ee70564291beb152fd051adcaf3cc720548936acd508c982ded193ba94f2
+evidence/CHECKS.md,证据索引与复验命令,本题交付方（AI 辅助制作）,本题原创 / 证据索引与复验命令,1.0,Commissioned-original,LICENSES/ORIGINAL.md,2cb8027930d8e2e8cd55eea61114721e5dcfc8ec951f76c1414a84cb3480efb5
+evidence/graphics.txt,图形窗口检查原始输出,本题交付方（AI 辅助制作）,本题本地测试，命令见 evidence/CHECKS.md,1.0,Commissioned-original,LICENSES/ORIGINAL.md,53ed42464d6160e50069cca40f981ed36840cd8a1a41a09d24c1ef59536f1403
+evidence/negative.txt,反例测试原始输出,本题交付方（AI 辅助制作）,本题本地测试，命令见 evidence/CHECKS.md,1.0,Commissioned-original,LICENSES/ORIGINAL.md,beb5c1decd2d09b7bdf5b13f0a0cb33523492e34bbab39d11ec492524aef8d0d
+evidence/package.txt,干净启动原始输出,本题交付方（AI 辅助制作）,本题本地测试，命令见 evidence/CHECKS.md,1.0,Commissioned-original,LICENSES/ORIGINAL.md,aba3d45f82de93bf68d172b1f9ca54a09a1092aacc5781f25cbb4aec5bfb5c39
+evidence/play.txt,完整计时与游戏测试原始输出,本题交付方（AI 辅助制作）,本题本地测试，命令见 evidence/CHECKS.md,1.0,Commissioned-original,LICENSES/ORIGINAL.md,cf9bf331ef8571b79b33dcad3df4667af1587265176df22494154100bad7d254
+evidence/public.txt,公开接口测试原始输出,本题交付方（AI 辅助制作）,本题本地测试，命令见 evidence/CHECKS.md,1.0,Commissioned-original,LICENSES/ORIGINAL.md,829851d1cff1a1202c5b499fb54bffeea2d21c8e33f4f6343abdd2f8d2e7bc42
+evidence/screens/bend-en.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,1dd759acffbe6a2075e42482f15702e566a90676eece32978b7f0c5d41945b66
+evidence/screens/best.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,31329718899fc76d69605d5490bb0105c7c0c2d4157c08b1dfbcd38520cb2519
+evidence/screens/close.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,1ee6d0ab8ac6e8729a0dcade6f9bbe763729d447aad25c60690dc312f88396d5
+evidence/screens/cover.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,fff73dd2bed2ba5cb99ff2a156a8965088dbde45387887ec40a68407ebeeb73f
+evidence/screens/finish.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,0b910606833fd1b0034b3c42efb43189e9eb7c3c730ddc7650499babdf4505f1
+evidence/screens/ghost.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,96fc2f00454efcbfa665b02a93fe3147aca4f97024babbfca2276cd559667de5
+evidence/screens/map.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,2228d598343081e0797e26bd96e437748f0cbb1dfc69c659b5d3d00c8bbd1207
+evidence/screens/missing.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,a9be53e3c3174fbc42ac22308820371d39fc7b78ea65a90e23c56422ea133bf0
+evidence/screens/photo40.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,f9cdae0713314c0bfbacbede3a71a4cb8f80420e19947f5b4d9590d0cbdac87d
+evidence/screens/photo41.png,Godot 4.5.1 实机截图,本题交付方（AI 辅助制作）,本题参考或起始工程的程序画面，Godot 4.5.1 视口直接保存,1.0,Commissioned-original,LICENSES/ORIGINAL.md,c0378cb1388b78bd8029e45184ea3227ded85adb56386702ab34d29af4fb2e7a
+evidence/trace.txt,追踪校验原始输出,本题交付方（AI 辅助制作）,本题本地测试，命令见 evidence/CHECKS.md,1.0,Commissioned-original,LICENSES/ORIGINAL.md,bc085697771e7d2b416263ca453e43fcd4dcb1119c03321a81c729e30428e56c
+evidence/validation.txt,综合验收原始输出,本题交付方（AI 辅助制作）,本题本地测试，命令见 evidence/CHECKS.md,1.0,Commissioned-original,LICENSES/ORIGINAL.md,6a016802601dff50568a73fec70c922634fdbc68c3a224ff231fe6bfb2f43d26
+final/art/brush.gd,矢量绘图与字体调用,本题交付方（AI 辅助制作）,本题参考成品 / 矢量绘图与字体调用,1.0,Commissioned-original,LICENSES/ORIGINAL.md,dac05c6c29260e8874b960c12b57302ef0abf3f657ecb27fc3eda5bfc25fc017
+final/art/coupe.gd,原创车辆绘制,本题交付方（AI 辅助制作）,本题参考成品 / 原创车辆绘制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,baef5dfe3e9d2aa79d942d87b5e44e8a9abc03c5d51e04ab64547cd6e04bb26d
+final/art/island.gd,赛道及海岸绘制,本题交付方（AI 辅助制作）,本题参考成品 / 赛道及海岸绘制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,3351e07eec6411a716a7e36f03d0728149e82ce3e80c086f554cc095ab104d0e
+final/art/lagoon.gdshader,水面程序着色,本题交付方（AI 辅助制作）,本题参考成品 / 水面程序着色,1.0,Commissioned-original,LICENSES/ORIGINAL.md,c7cbde956fe3f30184688a5ee2f0728f4a5f74addf585ac25b7cadeedb9b4127
+final/art/motor.gd,合成音效,本题交付方（AI 辅助制作）,本题参考成品 / 合成音效,1.0,Commissioned-original,LICENSES/ORIGINAL.md,c2fb5555696eb8f371e4ba9db1ac87da9ae738d76eebefd86ab981baf3dea30d
+final/art/poster.gd,海湾封面绘制,本题交付方（AI 辅助制作）,本题参考成品 / 海湾封面绘制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,d408d625adb1cdc6df2037f43c171e553090f1f8e0c234cda5dc7ac9f67409bd
+final/art/scenery.gd,静态场景网格合批,本题交付方（AI 辅助制作）,本题参考成品 / 静态场景网格合批,1.0,Commissioned-original,LICENSES/ORIGINAL.md,91bf59f36a7785757b6eb2f28e2130776d0ba42be79e98a20736848a29ba8c6f
+final/art/stage.gd,镜头、轮迹、门灯与幽灵显示,本题交付方（AI 辅助制作）,本题参考成品 / 镜头、轮迹、门灯与幽灵显示,1.0,Commissioned-original,LICENSES/ORIGINAL.md,84ad497dd66debee46c981d079e6f721bbe01cbb52637993c99a25e86f05986b
+final/assets/layout.gd,整数赛道、门与方向表,本题交付方（AI 辅助制作）,本题原创三次曲线路线与方向表，离线生成,1.0,Commissioned-original,LICENSES/ORIGINAL.md,71820d357edd221e90b1db6565b77f9e7fdc2a956b51bd508b702418e7c334be
+final/core/course.gd,定位与赛道版本,本题交付方（AI 辅助制作）,本题参考成品 / 定位与赛道版本,1.0,Commissioned-original,LICENSES/ORIGINAL.md,469fdea382a06c7203dbea5f7f565dbac14a15e97b26d90c581f9788bee03401
+final/core/drive.gd,逐步驾驶模型,本题交付方（AI 辅助制作）,本题参考成品 / 逐步驾驶模型,1.0,Commissioned-original,LICENSES/ORIGINAL.md,31fb7a2f6e3237927e02bcca89298c5e1ae83ca3623d4eb2a1bc59ff156db9be
+final/core/record.gd,个人最好录像存储,本题交付方（AI 辅助制作）,本题参考成品 / 个人最好录像存储,1.0,Commissioned-original,LICENSES/ORIGINAL.md,fcaa721ba74690f014d1f288252117e05b3405c26a83ac50fd3ac80acc6f7c78
+final/core/replay.gd,冲线录像与时间定位,本题交付方（AI 辅助制作）,本题参考成品 / 冲线录像与时间定位,1.0,Commissioned-original,LICENSES/ORIGINAL.md,8dd32c4aff788a4b47d5c8e21696182ec62191166f6b435ac122daaedf77a06a
+final/core/straight.gd,直道输入调度接口,本题交付方（AI 辅助制作）,本题参考成品 / 直道输入调度接口,1.0,Commissioned-original,LICENSES/ORIGINAL.md,d77a38fccf8baaf33661157a3188909c13ab9e86f0ba28fd3a5a94e89e176b03
+final/core/timing.gd,有限门与精确计时接口,本题交付方（AI 辅助制作）,本题参考成品 / 有限门与精确计时接口,1.0,Commissioned-original,LICENSES/ORIGINAL.md,0d1800f847c51d0749e5362e894fef42e8d8fe5f5dda147da2376b74572a0e83
+final/main.gd,场景流程与键盘控制,本题交付方（AI 辅助制作）,本题参考成品 / 场景流程与键盘控制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,10ce8aa9c706fe11952b047aecaa2ebd7b02f71267e26f1cfbf75d69660838c9
+final/main.tscn,主场景,本题交付方（AI 辅助制作）,本题参考成品 / 主场景,1.0,Commissioned-original,LICENSES/ORIGINAL.md,238f2b53baaf8b505d703f195ef3888698bbb20c137a416cdd4c14125b16a028
+final/project.godot,引擎项目,本题交付方（AI 辅助制作）,本题参考成品 / 引擎项目,1.0,Commissioned-original,LICENSES/ORIGINAL.md,a2249104c1e7d66f17d64a567daf6b9817865f0b0e42b61a9b83111c2836de41
+final/ui/booth.gd,冲线判读界面,本题交付方（AI 辅助制作）,本题参考成品 / 冲线判读界面,1.0,Commissioned-original,LICENSES/ORIGINAL.md,9142553f5983c8a14245124fec2cbf4d1fb1122cb35a554ec45ad4a2f2b9a3f4
+final/ui/interface.gd,菜单、HUD 与结算,本题交付方（AI 辅助制作）,本题参考成品 / 菜单、HUD 与结算,1.0,Commissioned-original,LICENSES/ORIGINAL.md,18a8b1bacb44602aa008bb74e1a8799e81d5803273a4625dcbc25f22db68c3a4
+final/ui/panel.gd,按钮与鼠标区域,本题交付方（AI 辅助制作）,本题参考成品 / 按钮与鼠标区域,1.0,Commissioned-original,LICENSES/ORIGINAL.md,708adc7732f33548cc7fb161e5302d384f0ab1ea9eb5640b25e3b45f169278ae
+judge/__init__.py,裁判模块入口,本题交付方（AI 辅助制作）,本题原创 / 裁判模块入口,1.0,Commissioned-original,LICENSES/ORIGINAL.md,4370ba97bf75f8320c1d991010b4d8215402fc49cf05ec2e3dbfcbe65f120b55
+judge/bench.gd,门线与直道被测接口调用,本题交付方（AI 辅助制作）,本题原创 / 门线与直道被测接口调用,1.0,Commissioned-original,LICENSES/ORIGINAL.md,620f3dce07fed636a8623db3c09b6dfd8118e02184ee9ebea0ba28f83316920e
+judge/cadence.gd,引擎帧调度实测,本题交付方（AI 辅助制作）,本题原创 / 引擎帧调度实测,1.0,Commissioned-original,LICENSES/ORIGINAL.md,291de8faf91fd8058263b060d8c6769a836508eda166fa0fc8e63836dd761485
+judge/driving.py,独立驾驶状态核对,本题交付方（AI 辅助制作）,本题原创 / 独立驾驶状态核对,1.0,Commissioned-original,LICENSES/ORIGINAL.md,0a078537071fb0e717054ab713ecae4cc8375cb4809dd3fa8fe1dbf863e5fda8
+judge/engine.py,隔离启动与资源核查,本题交付方（AI 辅助制作）,本题原创 / 隔离启动与资源核查,1.0,Commissioned-original,LICENSES/ORIGINAL.md,67d34fc5ee5ee8932bb09536fc9c7e3ddb274d455a82a111dad69b57e9be4be0
+judge/fixtures/laps.csv,四条固定驾驶输入,本题交付方（AI 辅助制作）,本题参考成品按 design/record_drives.gd 采集，无个人数据,1.0,Commissioned-original,LICENSES/ORIGINAL.md,ac257d20441854304301e103e395cfb9938c59afabd2b820d6e344f4f921fca2
+judge/fixtures/straight.csv,直道 22 条输入表,本题交付方（AI 辅助制作）,根据 R4 构造，20 至 41 步给油，6 步刹车，恢复加速,1.0,Commissioned-original,LICENSES/ORIGINAL.md,97fdae66564c55ba3f1149c27656653fb9b30a151987497f474bc2cdf3076ed2
+judge/live_keys.gd,真实引擎按键回放,本题交付方（AI 辅助制作）,本题原创 / 真实引擎按键回放,1.0,Commissioned-original,LICENSES/ORIGINAL.md,a276d00cd38d7da9e00f830e7be4afeca353c9c8502fe59d9b2d45abfbea56cf
+judge/negative.py,反例试验,本题交付方（AI 辅助制作）,本题原创 / 反例试验,1.0,Commissioned-original,LICENSES/ORIGINAL.md,ab5190ea655e42845f9096821e7ca776eae4657d2361d80093f316b15a7da6ee
+judge/oracle.py,有理数独立裁判,本题交付方（AI 辅助制作）,本题原创 / 有理数独立裁判,1.0,Commissioned-original,LICENSES/ORIGINAL.md,6131edeec2883a1949e5ac69ba85c43141d758dfd8371cf71c02cdf1757456f7
+judge/scorecard.csv,空白评分表,本题交付方（AI 辅助制作）,本题原创 / 空白评分表,1.0,Commissioned-original,LICENSES/ORIGINAL.md,e4fa02c12a75293ada82aa4fad59ad389374fa96cdc1ce9ffbcb1a4553560701
+judge/session.gd,主场景回归操作,本题交付方（AI 辅助制作）,本题原创 / 主场景回归操作,1.0,Commissioned-original,LICENSES/ORIGINAL.md,f127a8a1cacd549268e262d754e0ab1988279276cc91c038ff84fbdde90344c0
+judge/settings.gd,导入后主场景与实际物理频率检查,本题交付方（AI 辅助制作）,本题原创 / 导入后主场景与实际物理频率检查,1.0,Commissioned-original,LICENSES/ORIGINAL.md,dc00f50e7bfa2598032ac662fe9813e2e02b96bfe73af556202a0bd113bc4ee9
+starter/CONTRACT.md,公开接口说明,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 公开接口说明,1.0,Commissioned-original,LICENSES/ORIGINAL.md,c5ead61b3d48b320c6cbdbb52c2ec7ca0fd5e818f7b16dc7145665d1cea89fb6
+starter/art/brush.gd,矢量绘图与字体调用,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 矢量绘图与字体调用,1.0,Commissioned-original,LICENSES/ORIGINAL.md,dac05c6c29260e8874b960c12b57302ef0abf3f657ecb27fc3eda5bfc25fc017
+starter/art/coupe.gd,原创车辆绘制,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 原创车辆绘制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,baef5dfe3e9d2aa79d942d87b5e44e8a9abc03c5d51e04ab64547cd6e04bb26d
+starter/art/island.gd,赛道及海岸绘制,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 赛道及海岸绘制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,3351e07eec6411a716a7e36f03d0728149e82ce3e80c086f554cc095ab104d0e
+starter/art/lagoon.gdshader,水面程序着色,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 水面程序着色,1.0,Commissioned-original,LICENSES/ORIGINAL.md,c7cbde956fe3f30184688a5ee2f0728f4a5f74addf585ac25b7cadeedb9b4127
+starter/art/motor.gd,合成音效,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 合成音效,1.0,Commissioned-original,LICENSES/ORIGINAL.md,c2fb5555696eb8f371e4ba9db1ac87da9ae738d76eebefd86ab981baf3dea30d
+starter/art/poster.gd,海湾封面绘制,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 海湾封面绘制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,d408d625adb1cdc6df2037f43c171e553090f1f8e0c234cda5dc7ac9f67409bd
+starter/art/scenery.gd,静态场景网格合批,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 静态场景网格合批,1.0,Commissioned-original,LICENSES/ORIGINAL.md,91bf59f36a7785757b6eb2f28e2130776d0ba42be79e98a20736848a29ba8c6f
+starter/assets/layout.gd,整数赛道、门与方向表,本题交付方（AI 辅助制作）,本题原创三次曲线路线与方向表，离线生成,1.0,Commissioned-original,LICENSES/ORIGINAL.md,71820d357edd221e90b1db6565b77f9e7fdc2a956b51bd508b702418e7c334be
+starter/core/course.gd,定位与赛道版本,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 定位与赛道版本,1.0,Commissioned-original,LICENSES/ORIGINAL.md,469fdea382a06c7203dbea5f7f565dbac14a15e97b26d90c581f9788bee03401
+starter/core/drive.gd,逐步驾驶模型,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 逐步驾驶模型,1.0,Commissioned-original,LICENSES/ORIGINAL.md,655093349c9091e45c1366c3923c28809b1289c40d7a828fa801a1d475070aa0
+starter/core/straight.gd,直道输入调度接口,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 直道输入调度接口,1.0,Commissioned-original,LICENSES/ORIGINAL.md,43bf6e49071aa08179ca213d9aafff0b60c8f914d45687810e823a0e3d6355ed
+starter/core/timing.gd,有限门与精确计时接口,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 有限门与精确计时接口,1.0,Commissioned-original,LICENSES/ORIGINAL.md,c83187f7f61a3a1dfb4146020d06e8a25c316a64fc3c732e5d927f70d7dd55c3
+starter/main.gd,场景流程与键盘控制,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 场景流程与键盘控制,1.0,Commissioned-original,LICENSES/ORIGINAL.md,18121ed4ed493cb287c04d9893dd436c2cf89d911fdca2456ffff9fd1781c394
+starter/main.tscn,主场景,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 主场景,1.0,Commissioned-original,LICENSES/ORIGINAL.md,238f2b53baaf8b505d703f195ef3888698bbb20c137a416cdd4c14125b16a028
+starter/project.godot,引擎项目,本题交付方（AI 辅助制作）,本题原始资产与起始工作台 / 引擎项目,1.0,Commissioned-original,LICENSES/ORIGINAL.md,749d93cc84ed571c852f749f2e8f83f71124d2be0bc6e1ce40cc2bd688d76b71
+verify.py,验收入口,本题交付方（AI 辅助制作）,本题原创 / 验收入口,1.0,Commissioned-original,LICENSES/ORIGINAL.md,31c66427ecf375cb48eb42b30c9327edfb7fcb1c27fd1b88bf3d20de61e9e987
+verify_sources.py,来源校验,本题交付方（AI 辅助制作）,本题原创 / 来源校验,1.0,Commissioned-original,LICENSES/ORIGINAL.md,f4f0dc12a008e1e810e29d19312e8e60c06c3dd67192dc0df3fea99134ac8d52

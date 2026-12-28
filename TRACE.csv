@@ -1,0 +1,7 @@
+requirement,test,points,input,expectation,observed,evidence,probe
+R1,T1,15,starter/core/straight.gd|judge/bench.gd,三门六种节点排列均按相交时刻推进,six scene-tree orders,evidence/play.txt,judge/oracle.py
+R2,T2,15,judge/oracle.py,反向沿线无效且闭端点及补跑行为符合要求,301 paths including reverse,evidence/play.txt,judge/bench.gd
+R3,T3,20,judge/bench.gd,6561 组有向位移逐条正确且四组数量依次为 4743 1140 514 164,"buckets=[4743, 1140, 514, 164]",evidence/play.txt,judge/oracle.py
+R4,T4,20,judge/fixtures/straight.csv,41 步输入快 1/55 步且能在慢放核验,1/55 tick = 1/3300 s,evidence/play.txt,judge/oracle.py|judge/session.gd|AGENT_PLAY.md
+R5,T5,15,judge/fixtures/straight.csv|judge/fixtures/laps.csv,三种调度原始录像及排名吻合且幽灵无接触无代触发,"66 tapes, 7920 steps|T5/callbacks 30 Hz|T5/callbacks 60 Hz|T5/callbacks 144 Hz|T5/ghost isolated 4/4",evidence/play.txt,judge/oracle.py|judge/cadence.gd|judge/session.gd
+R6,T6,15,judge/fixtures/laps.csv,按键完赛补门慢放重试与保存均通过,"actions 42/42, storage 26/26|T6/input 30 Hz chase|T6/input 60 Hz base|T6/input 144 Hz chase|T6/input 60 Hz brake",evidence/play.txt,judge/driving.py|judge/live_keys.gd|judge/session.gd|AGENT_PLAY.md
